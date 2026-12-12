@@ -8,7 +8,7 @@ dependencies = [
     "uvicorn",
     "range-core",
     "range-infrastructure",
-    "opentelemetry-instrumentation-fastapi>=0.66b2",
+    "opentelemetry-instrumentation-fastapi>=0.67b1",
 ]
 
 [build-system]
